@@ -1,0 +1,6 @@
+{
+  "name": "Jack-Student Managemenet System",
+  "description": "The premium portfolio of Jack, 3D Creator, including a stunning student submission and project marks tracking portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
